@@ -1,0 +1,2 @@
+model,auc,f1_score
+Robust_XGBoost_AT,0.9968494363759725,0.23488900285735217

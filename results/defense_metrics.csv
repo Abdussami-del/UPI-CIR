@@ -1,0 +1,2 @@
+model,auc,f1_score
+Robust_XGBoost_Under_Attack,0.9963466072668307,0.20531880807433514
